@@ -2,7 +2,7 @@
 
 
 Privacy Policy
-Last Updated: November 15, 2025
+Last Updated: December 30, 2026
 
 Data Storage and Security
 Synthetiq applications and services put your privacy first. For most of our apps, all data you provide, such as personal details, client information, and app content, is stored securely on your device unless a feature clearly requires otherwise. Our native mobile apps use secure, local storage. Unless you create an account or use a feature that needs it, we do not send your data to our servers or to any third party.
@@ -18,6 +18,9 @@ We do not and will not attempt to view, collect, or analyze any individual user 
 
 Ads and External Services
 If ads appear in future Synthetiq apps, Synthetiq does not collect or store any data related to those ads. Ad networks may follow their own privacy policies, but Synthetiq does not process or retain any ad-related data. If we add third-party integrations like analytics, payments, or cloud sync, you will be informed and will control what, if any, data is shared.
+
+Synthetiq Books: Attention Scroll, Camera and Face Data
+Attention Scroll is an optional feature in Synthetiq Books. It is off by default. It scrolls the page only while you are looking at it. To do that, it uses the TrueDepth camera on iPhone and iPad, or the front camera on Android, while it is scrolling a page. We do not collect any face data. Face position, gaze direction and eye blinks are read on your device, used at once to scroll the page, and not kept. No pictures or face data are saved, sent to us or shared with anyone. Only your on or off choices for this feature are saved, on your device. You can turn Attention Scroll off in Books, or remove camera access in your device settings, at any time.
 
 Data Deletion and Control
 Because your data is either local or account-based only, you can remove your information by uninstalling the app or deleting your account. Where available, you can also use built-in deletion tools.
